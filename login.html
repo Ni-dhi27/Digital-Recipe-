@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Digital Recipe Book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+    <nav class="auth-nav">
+        <a href="index.html" class="back-to-home">← Back to Home</a>
+    </nav>
+
+    <div class="auth-card">
+        <h2>Welcome Back</h2>
+        <p>Log in to access your personal recipe collection.</p>
+        
+        <form class="auth-form" onsubmit="event.preventDefault(); alert('Login Successful! Welcome back.'); window.location.href='index.html';">
+            <div class="auth-group">
+                <label for="login-id">Email or Mobile Number</label>
+                <input type="text" id="login-id" placeholder="Enter email or mobile" required>
+            </div>
+            <div class="auth-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+            </div>
+            
+            <button type="submit" class="auth-btn">Log In</button>
+        </form>
+
+        <div class="auth-footer">
+            <p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+        </div>
+    </div>
+
+    <script>
+        // Check for dark mode
+        if (localStorage.getItem("theme") === "dark") document.body.classList.add("dark-mode");
+    </script>
+</body>
+</html>
